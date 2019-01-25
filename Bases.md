@@ -19,14 +19,3 @@ Les noms des variables et des fonctions doivent etre distinct et fournir une id�
 Ne dupliquer pas du code
 
 Nous avons deja etabli que le code est une problème. Ducoup, pourquoi dupliquer vos problème pour gagner quelques minutes ? Si vous avez a copier plus de deux ligne de code, alors vous avez probablement rater une meilleur solution. Un fonctiion générique ou une autre boucle ?
-Pages 7
-
-    Home
-    [Agnes cours] Java note diverses (p1)
-    [Agnes cours]Java note diverses (p2)
-    [Algo convention]Note diverse
-    [jug kotlin]Note diverse
-    [Learning Java] Note diverse chapitre 1
-    [Théorie]Tableau
-
-Clone this wiki locally
